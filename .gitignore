@@ -1,0 +1,13 @@
+# Secrets (Wi-Fi password, Blynk token) - never upload
+secrets.h
+
+# Build output
+build/
+*.bin
+*.elf
+.pio/
+
+# Editor / OS junk
+.vscode/
+.DS_Store
+Thumbs.db
