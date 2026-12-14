@@ -7,9 +7,10 @@ An ESP32 and a thermal sensor that warn you when a stove is left hot and unatten
 > Do not use it in place of smoke or CO alarms or attended cooking. See [Limitations](#limitations-and-what-id-improve).
 
 **Status:** Completed prototype · **Built:** Aug 2025 to May 2026 · **Uploaded:** Dec 2026
+
 Two-person team project for Engineering Design & Development (Project Lead The Way), Middleton High School.
 
-<img src="docs/images/prototype-exterior.jpg" alt="Finished prototype wrapped in Kapton tape" width="420"> <img src="docs/images/prototype-interior.jpg" alt="Inside the enclosure" width="420">
+<img src="docs/images/prototype-exterior.jpg" alt="Finished prototype wrapped in Kapton tape" width="360"> <img src="docs/images/prototype-interior.jpg" alt="Inside the enclosure" width="360">
 
 ## What it does
 
@@ -25,6 +26,8 @@ From the Blynk app you can:
 - set the alert timeout anywhere from 1 to 15 minutes
 
 <img src="docs/images/blynk-dashboard.jpg" alt="Blynk mobile dashboard" width="260">
+
+*The Blynk dashboard during testing. The current firmware adds the override, dismiss and timeout controls.*
 
 ## How it works
 
