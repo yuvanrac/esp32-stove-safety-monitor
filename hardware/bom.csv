@@ -1,0 +1,19 @@
+Item,Part/Model,Qty,Vendor,Unit Cost (USD),Total (USD),Purpose
+ESP32 Dev Board,ESP32-WROOM-32,1,Amazon,12.00,12.00,Main controller; Wi-Fi; I2C; onboard regulator accepts battery voltage
+Thermal Sensor,MLX90640-D55 (Adafruit #4469),1,Adafruit,60.00,60.00,32x24 IR array; 55 deg field of view; I2C at 400 kHz
+PIR Motion Sensor,AM312,1,Amazon,3.00,3.00,Compact; 3.3 V compatible
+18650 Li-Ion Battery,INR18650-20R,1,Amazon,9.00,9.00,2000 mAh 3.7 V
+18650 Battery Holder,Single-cell holder,1,Amazon,2.00,2.00,User-replaceable battery
+Charging Module,TP4056 with DW01A,1,Amazon,3.00,3.00,USB-C charging; overcharge/over-discharge/short protection
+Power Switch,SS-12D00 SPDT,1,Amazon,1.50,1.50,Exterior master power control
+Active Buzzer,5V active buzzer,1,Amazon,1.50,1.50,~85 dB SPL at 1 m
+NPN Transistor,2N2222A,1,Amazon,0.25,0.25,Buzzer driver (buzzer draws 25-30 mA; GPIO limit 12 mA)
+Resistors/Passives,Assorted kit (1k base; 220 ohm LED),1,Amazon,3.00,3.00,
+Protoboard,2x8 cm double-sided,1,Amazon,5.00,5.00,Soldered component mounting
+Wires/Hardware,Assorted jumpers,1,Amazon,5.00,5.00,
+Enclosure,3D-printed PLA (Autodesk Inventor),1,In-house,8.00,8.00,Custom housing
+Kapton Tape,Polyimide 1-in roll,1,Amazon,4.00,4.00,Heat-rated to 260 C; sealing and thermal protection
+Mounting Hardware,3M VHB + brackets,1,Amazon,3.00,3.00,Adhesive above-stove mount
+LED Indicator,5 mm red LED,1,Amazon,0.50,0.50,Status light
+Sensor Window,Silicone sheet,1,Amazon,2.00,2.00,IR-transparent aperture cover
+TOTAL,,,,,124.75,
